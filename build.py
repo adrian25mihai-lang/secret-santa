@@ -3,7 +3,7 @@
 Fiecare nume primește mereu aceeași persoană; perechile nu apar în clar în sursă."""
 import hashlib, json, secrets, random, unicodedata, pathlib
 
-NAMES = ["Anuta", "Ion", "Andreea", "Liviu", "Denisa", "Adrian"]
+NAMES = ["Anuta", "Ion", "Andreea", "Liviu", "Denisa", "Adrian", "Marioara"]
 
 def norm(s):
     s = unicodedata.normalize("NFD", s.strip().lower())
